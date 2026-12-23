@@ -91,5 +91,6 @@ pmclapply <- function(X, FUN, ..., progress = TRUE, spinner = FALSE, title = "",
                   mc.allow.recursive = mc.allow.recursive,
                   affinity.list = affinity.list, ...)
   closeProgress(start, title = title, eta = eta)
+  if (length(ret) == length(X)) names(ret) <- names(X)
   ret
 }
